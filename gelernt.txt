@@ -1,1 +1,0 @@
-- html struktur , css design  und js logik bzw interaktivität  
