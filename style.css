@@ -1,0 +1,97 @@
+/* damit es für handy geeignet ist flexbox*/
+
+.buttons{
+  display: flex;
+  flex-wrap: wrap; /* Erlaubt den Buttons, in die nächste Zeile zu springen */
+  justify-content: center;
+  gap: 15px; 
+  padding : 20px; 
+}
+
+:root {
+  /* Hintergrund & Text */
+  --bg-color: #e0f5eae2;     
+  --text-main: #4a4a4a;     
+  --text-light: #7d7d7d;    /* Für Untertitel */
+  
+  
+  --color-happy: #f9e2af;   
+  --color-sad: #b3cde0;      
+  --color-grateful: #ccebc5; 
+  --color-angry: #fbb4ae;    
+  --color-lonely: #decbe4;   
+  --color-anxious: #fed9a6;
+  --color-random: #b2beef; 
+}
+
+/* die Variablen auf das Design an wenden */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Clean & Modern */
+  line-height: 1.6;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+button {
+  background: white;       
+  border: 2px solid;       
+  border-radius: 50px;     
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease; /* Macht Bewegungen geschmeidig */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05); 
+}
+
+/* Klassen aus HTML und die Variablen aus :root */
+.happy { border-color: var(--color-happy); color: #8a7b00; }
+.sad { border-color: var(--color-sad); color: #4a6a8a; }
+.grateful { border-color: var(--color-grateful); color: #4a7a4a; }
+.angry { border-color: var(--color-angry); color: #8a4a4a; }
+.lonely { border-color: var(--color-lonely); color: #6c5c7c; }
+.anxious { border-color: var(--color-anxious); color: #8a6d3b; }
+.btn-random {
+  background-color: var(--color-random);
+  border: 2px solid#fbfbfb82;
+  color: #ffffff;
+  font-weight: bold;
+  margin-left: 17px; 
+}
+.btn-random:hover {
+  background-color: #bdbdbd;
+  color: white;
+}
+
+/* Drüberfahren (Hover) */
+button:hover {
+  transform: translateY(-3px); 
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+#verse-container {
+  margin-top: 50px;       
+  padding: 40px;         
+  max-width: 600px;       
+  width: 90%;             /* Wichtig für das Handy! */
+  background-color: white; 
+  border-radius: 20px;    
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); 
+  text-align: center;
+  border-left: 5px solid var(--color-grateful);
+  
+  transition: all 0.5s ease;
+}
+
+#verse-text {
+  font-size: 1.4rem;      
+  font-style: italic;    
+  color: var(--text-main);
+  margin: 0;
+}
+
